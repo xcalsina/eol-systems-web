@@ -1,0 +1,220 @@
+{
+    "nav": {
+        "home": "Home",
+        "projects": "Projects",
+        "services": "Services",
+        "technologies": "Technologies",
+        "about": "About Us",
+        "contact": "Contact"
+    },
+    "home": {
+        "hero": {
+            "title": "Custom Industrial Software Solutions",
+            "subtitle": "Experts in industrial protocols and critical notification systems",
+            "description": "20+ years developing custom solutions for the industry. From sensors to dashboards, we integrate whatever you need.",
+            "cta_primary": "View Projects",
+            "cta_secondary": "Contact Us",
+            "stat_years": "Years Experience",
+            "stat_projects": "Projects Completed",
+            "stat_support": "Support Available"
+        },
+        "services": {
+            "title": "Our Services",
+            "subtitle": "Complete solutions for your industry",
+            "notification": {
+                "title": "Notification Systems",
+                "description": "Multi-channel alert systems from industrial protocols"
+            },
+            "production": {
+                "title": "Production Control",
+                "description": "Real-time manufacturing line monitoring and analysis"
+            },
+            "scientific": {
+                "title": "Scientific Data Management",
+                "description": "Specialized applications for laboratories and research"
+            },
+            "integration": {
+                "title": "Multi-Protocol Integration",
+                "description": "We connect heterogeneous systems with standard protocols"
+            },
+            "view_all": "View All Services"
+        },
+        "clients": {
+            "title": "Trusted by"
+        },
+        "differentiators": {
+            "title": "Why EOL System?",
+            "subtitle": "What makes us different",
+            "experience": {
+                "title": "20+ Years Experience",
+                "text": "Progressive specialization in industrial communications since 2002"
+            },
+            "protocols": {
+                "title": "Critical Protocol Experts",
+                "text": "Modbus, OPC-UA, MQTT, SNMP - We master what your industry needs"
+            },
+            "agile": {
+                "title": "Agile Team",
+                "text": "Small company with maximum adaptability and personalized attention"
+            },
+            "endtoend": {
+                "title": "End-to-End Solutions",
+                "text": "From sensors to dashboards: we integrate the entire value chain"
+            }
+        },
+        "cta": {
+            "title": "Have a Technical Challenge?",
+            "subtitle": "Let's talk about how we can help you integrate everything",
+            "button": "Contact Now"
+        }
+    },
+    "projects": {
+        "title": "Projects",
+        "subtitle": "Real success stories demonstrating our technical capability",
+        "no_results": "No projects found with these filters",
+        "filter_sector": "Filter by Sector",
+        "filter_technology": "Filter by Technology",
+        "all_sectors": "All Sectors",
+        "all_technologies": "All Technologies"
+    },
+    "project_detail": {
+        "challenge": "The Challenge",
+        "solution": "The Solution",
+        "results": "Results",
+        "gallery": "Gallery",
+        "info": "Project Info",
+        "client": "Client",
+        "sector": "Sector",
+        "technologies": "Technologies",
+        "visit_site": "Visit Website",
+        "similar_project": "Similar Project?",
+        "similar_text": "If you have a similar technical challenge, we can help",
+        "contact_us": "Contact Us",
+        "related_projects": "Related Projects"
+    },
+    "services": {
+        "title": "Services",
+        "subtitle": "Complete solutions for every stage of your project",
+        "consulting": {
+            "title": "Consulting & Analysis",
+            "description": "System audit, architecture design, and technology selection"
+        },
+        "development": {
+            "title": "Custom Development",
+            "description": "Web, desktop applications, and industrial integrations"
+        },
+        "notification": {
+            "title": "Notification Systems",
+            "description": "Real-time multi-channel alerts for critical systems"
+        },
+        "integration": {
+            "title": "System Integration",
+            "description": "We connect heterogeneous protocols into a unified solution"
+        },
+        "support": {
+            "title": "Support & Maintenance",
+            "description": "Updates, improvements, and specialized technical support"
+        },
+        "cta": {
+            "title": "Ready to Start?",
+            "subtitle": "Tell us what you need and we'll help you find the best solution",
+            "button": "Request Consulting"
+        }
+    },
+    "technologies": {
+        "title": "Technologies",
+        "subtitle": "Industrial protocols and development stack we master",
+        "protocols": {
+            "title": "Industrial Protocols",
+            "subtitle": "Native communication with your systems",
+            "modbus": "Standard protocol for PLCs and industrial devices",
+            "opcua": "Industry 4.0 standard for interoperability",
+            "mqtt": "Lightweight publish/subscribe protocol for IoT",
+            "snmp": "Monitoring of network devices and hardware"
+        },
+        "stack": {
+            "title": "Development Stack",
+            "subtitle": "Modern and robust technologies"
+        },
+        "architecture": {
+            "title": "Typical Architecture",
+            "subtitle": "How we integrate your systems"
+        }
+    },
+    "about": {
+        "title": "About Us",
+        "subtitle": "Industrial software experts since 2002",
+        "history": {
+            "title": "Our History",
+            "paragraph1": "EOL System was born in 2002 with the goal of offering custom software solutions for the industry. We started developing communication applications for the industrial sector, progressively specializing in protocols like Modbus, OPC-UA, and MQTT.",
+            "paragraph2": "Over more than 20 years, we have evolved along with our clients, adapting to new technologies and market needs. From critical notification systems to scientific web applications, our versatility has allowed us to work in very diverse sectors.",
+            "paragraph3": "Today, EOL System is synonymous with technical quality, adaptability, and commitment. We continue to be a small company, but that allows us to offer personalized attention and adaptability that large consultancies cannot match."
+        },
+        "values": {
+            "title": "Our Values",
+            "subtitle": "What defines us",
+            "proximity": {
+                "title": "Proximity",
+                "text": "Direct relationship with the client. No intermediaries, no bureaucracy."
+            },
+            "excellence": {
+                "title": "Technical Excellence",
+                "text": "Deep knowledge of industrial protocols and modern technologies."
+            },
+            "commitment": {
+                "title": "Commitment",
+                "text": "We meet deadlines and get involved in the success of every project."
+            }
+        },
+        "team": {
+            "title": "Team",
+            "description": "A technical team with proven experience in complex industrial projects. Engineers specialized in industrial communications, web development, and critical systems."
+        },
+        "location": {
+            "title": "Location",
+            "description": "We are located in Monistrol de Montserrat, Barcelona. We work with clients throughout Catalonia and Spain, with occasional international projects.",
+            "address": "Address"
+        }
+    },
+    "contact": {
+        "title": "Contact",
+        "subtitle": "Let's talk about your project",
+        "form": {
+            "title": "Send us a message",
+            "name": "Full Name",
+            "company": "Company",
+            "email": "Email",
+            "phone": "Phone (optional)",
+            "project_type": "Project Type",
+            "project_types": {
+                "notification": "Notification System",
+                "production": "Production Control",
+                "web": "Web Application",
+                "integration": "System Integration",
+                "other": "Other"
+            },
+            "message": "Message",
+            "language": "Preferred Language",
+            "privacy": "I have read and accept the privacy policy",
+            "submit": "Send Message",
+            "sending": "Sending...",
+            "success": "Message sent successfully. We will reply soon.",
+            "error": "Error sending message. Please try again."
+        },
+        "info": {
+            "title": "Contact Info",
+            "location": "Location",
+            "hours": "Hours",
+            "hours_detail": "Monday to Friday: 9:00 - 18:00"
+        }
+    },
+    "footer": {
+        "description": "Custom industrial software solutions. Experts in industrial protocols and notification systems.",
+        "links": "Links",
+        "legal": "Legal",
+        "privacy": "Privacy",
+        "terms": "Terms",
+        "cookies": "Cookies",
+        "copyright": "© 2025 EOL System, S.L. All rights reserved."
+    }
+}

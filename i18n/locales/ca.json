@@ -1,0 +1,220 @@
+{
+    "nav": {
+        "home": "Inici",
+        "projects": "Projectes",
+        "services": "Serveis",
+        "technologies": "Tecnologies",
+        "about": "Sobre nosaltres",
+        "contact": "Contacte"
+    },
+    "home": {
+        "hero": {
+            "title": "Solucions de software industrial a mida",
+            "subtitle": "Experts en protocols industrials i sistemes de notificació crítics",
+            "description": "20+ anys desenvolupant solucions a mida per a la indústria. Des de sensors fins a dashboards, integrem el que necessitis.",
+            "cta_primary": "Veure projectes",
+            "cta_secondary": "Contactar",
+            "stat_years": "Anys d'experiència",
+            "stat_projects": "Projectes completats",
+            "stat_support": "Suport disponible"
+        },
+        "services": {
+            "title": "Els Nostres Serveis",
+            "subtitle": "Solucions completes per a la teva indústria",
+            "notification": {
+                "title": "Sistemes de Notificació",
+                "description": "Sistemes d'alerta multi-canal des de protocols industrials"
+            },
+            "production": {
+                "title": "Control de Producció",
+                "description": "Monitorització i anàlisi de línies de fabricació en temps real"
+            },
+            "scientific": {
+                "title": "Gestió de Dades Científiques",
+                "description": "Aplicacions especialitzades per a laboratoris i recerca"
+            },
+            "integration": {
+                "title": "Integració Multi-Protocol",
+                "description": "Connectem sistemes heterogenis amb protocols estàndard"
+            },
+            "view_all": "Veure tots els serveis"
+        },
+        "clients": {
+            "title": "Confien en nosaltres"
+        },
+        "differentiators": {
+            "title": "Per què EOL System?",
+            "subtitle": "El que nos fa diferents",
+            "experience": {
+                "title": "20+ anys d'experiència",
+                "text": "Especialització progressiva en comunicacions industrials des de 2002"
+            },
+            "protocols": {
+                "title": "Experts en protocols crítics",
+                "text": "Modbus, OPC-UA, MQTT, SNMP - Dominem el que la teva indústria necessita"
+            },
+            "agile": {
+                "title": "Equip àgil",
+                "text": "Empresa petita amb capacitat de màxima adaptació i atenció personalitzada"
+            },
+            "endtoend": {
+                "title": "Solucions end-to-end",
+                "text": "Des de sensors fins a dashboards: integrem tota la cadena de valor"
+            }
+        },
+        "cta": {
+            "title": "Tens un desafiament tècnic?",
+            "subtitle": "Parlem sobre com podem ajudar-te a integrar-ho tot",
+            "button": "Contactar ara"
+        }
+    },
+    "projects": {
+        "title": "Projectes",
+        "subtitle": "Casos d'èxit reals que demostren la nostra capacitat tècnica",
+        "no_results": "No s'han trobat projectes amb aquests filtres",
+        "filter_sector": "Filtrar per sector",
+        "filter_technology": "Filtrar per tecnologia",
+        "all_sectors": "Tots els sectors",
+        "all_technologies": "Totes les tecnologies"
+    },
+    "project_detail": {
+        "challenge": "El Desafiament",
+        "solution": "La Solució",
+        "results": "Resultats",
+        "gallery": "Galeria",
+        "info": "Informació del Projecte",
+        "client": "Client",
+        "sector": "Sector",
+        "technologies": "Tecnologies",
+        "visit_site": "Visitar lloc web",
+        "similar_project": "Projecte similar?",
+        "similar_text": "Si tens un desafiament tècnic semblant, podem ajudar-te",
+        "contact_us": "Contacta'ns",
+        "related_projects": "Projectes Relacionats"
+    },
+    "services": {
+        "title": "Serveis",
+        "subtitle": "Solucions completes per a cada etapa del teu projecte",
+        "consulting": {
+            "title": "Consultoria i Anàlisi",
+            "description": "Auditoria de sistemes, disseny d'arquitectures i selecció tecnològica"
+        },
+        "development": {
+            "title": "Desenvolupament a Mida",
+            "description": "Aplicacions web, escriptori i integracions industrials"
+        },
+        "notification": {
+            "title": "Sistemes de Notificació",
+            "description": "Alertes en temps real multi-canal per a sistemes crítics"
+        },
+        "integration": {
+            "title": "Integració de Sistemes",
+            "description": "Connectem protocols heterogenis en una solució unificada"
+        },
+        "support": {
+            "title": "Suport i Manteniment",
+            "description": "Actualitzacions, millores i suport tècnic especialitzat"
+        },
+        "cta": {
+            "title": "Llest per començar?",
+            "subtitle": "Explica'ns què necessites i t'ajudarem a trobar la millor solució",
+            "button": "Sol·licitar consultoria"
+        }
+    },
+    "technologies": {
+        "title": "Tecnologies",
+        "subtitle": "Protocols industrials i stack de desenvolupament que dominem",
+        "protocols": {
+            "title": "Protocols Industrials",
+            "subtitle": "Comunicació nativa amb els teus sistemes",
+            "modbus": "Protocol estàndard per a PLCs i dispositius industrials",
+            "opcua": "Estàndard Indústria 4.0 per a interoperabilitat",
+            "mqtt": "Protocol lleuger publish/subscribe per a IoT",
+            "snmp": "Monitorització de dispositius de xarxa i hardware"
+        },
+        "stack": {
+            "title": "Stack de Desenvolupament",
+            "subtitle": "Tecnologies modernes i robustes"
+        },
+        "architecture": {
+            "title": "Arquitectura Típica",
+            "subtitle": "Així integrem els teus sistemes"
+        }
+    },
+    "about": {
+        "title": "Sobre Nosaltres",
+        "subtitle": "Experts en software industrial des de 2002",
+        "history": {
+            "title": "La Nostra Història",
+            "paragraph1": "EOL System neix el 2002 amb l'objectiu d'oferir solucions de software a mida per a la indústria. Vam començar desenvolupant aplicacions de comunicacions per al sector industrial, especialitzant-nos progressivament en protocols com Modbus, OPC-UA i MQTT.",
+            "paragraph2": "Al llarg de més de 20 anys, hem evolucionat juntament amb els nostres clients, adaptant-nos a les noves tecnologies i necessitats del mercat. Des de sistemes de notificació crítics fins a aplicacions web científiques, la nostra versatilitat ens ha permès treballar en sectors molt diversos.",
+            "paragraph3": "Avui, EOL System és sinònim de qualitat tècnica, adaptabilitat i compromís. Continuem sent una empresa petita, però això ens permet oferir una atenció personalitzada i una capacitat d'adaptació que les grans consultores no poden igualar."
+        },
+        "values": {
+            "title": "Els Nostres Valors",
+            "subtitle": "El que ens defineix",
+            "proximity": {
+                "title": "Proximitat",
+                "text": "Relació directa amb el client. Sense intermediaris, sense burocràcia."
+            },
+            "excellence": {
+                "title": "Excel·lència Tècnica",
+                "text": "Coneixement profund de protocols industrials i tecnologies modernes."
+            },
+            "commitment": {
+                "title": "Compromís",
+                "text": "Complim terminis i ens involucrem en l'èxit de cada projecte."
+            }
+        },
+        "team": {
+            "title": "Equip",
+            "description": "Un equip tècnic amb experiència demostrada en projectes industrials complexos. Enginyers especialitzats en comunicacions industrials, desenvolupament web i sistemes crítics."
+        },
+        "location": {
+            "title": "Ubicació",
+            "description": "Estem ubicats a Monistrol de Montserrat, Barcelona. Treballem amb clients de tota Catalunya i Espanya, amb projectes internacionals puntuals.",
+            "address": "Adreça"
+        }
+    },
+    "contact": {
+        "title": "Contacte",
+        "subtitle": "Parlem del teu projecte",
+        "form": {
+            "title": "Envia'ns un missatge",
+            "name": "Nom complet",
+            "company": "Empresa",
+            "email": "Email",
+            "phone": "Telèfon (opcional)",
+            "project_type": "Tipus de projecte",
+            "project_types": {
+                "notification": "Sistema de notificació",
+                "production": "Control de producció",
+                "web": "Aplicació web",
+                "integration": "Integració de sistemes",
+                "other": "Altre"
+            },
+            "message": "Missatge",
+            "language": "Idioma preferit",
+            "privacy": "He llegit i accepto la política de privacitat",
+            "submit": "Enviar missatge",
+            "sending": "Enviant...",
+            "success": "Missatge enviat correctament. Et respondrem aviat.",
+            "error": "Error a l'enviar el missatge. Si us plau, intenta-ho de nou."
+        },
+        "info": {
+            "title": "Informació de Contacte",
+            "location": "Ubicació",
+            "hours": "Horari",
+            "hours_detail": "Dilluns a Divendres: 9:00 - 18:00"
+        }
+    },
+    "footer": {
+        "description": "Solucions de software industrial a mida. Experts en protocols industrials i sistemes de notificació.",
+        "links": "Enllaços",
+        "legal": "Legal",
+        "privacy": "Privacitat",
+        "terms": "Termes",
+        "cookies": "Cookies",
+        "copyright": "© 2025 EOL System, S.L. Tots els drets reservats."
+    }
+}
